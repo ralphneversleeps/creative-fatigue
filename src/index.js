@@ -24,13 +24,14 @@ async function main() {
   const accessToken = process.env.META_ACCESS_TOKEN;
   const adAccountId = process.env.META_AD_ACCOUNT_ID;
   const accountName = process.env.ACCOUNT_NAME || 'SWIFF';
+  const skipPdf = process.argv.includes('--html-only');
 
   if (!accessToken || !adAccountId) {
     console.error('❌ Missing META_ACCESS_TOKEN or META_AD_ACCOUNT_ID');
     process.exit(1);
   }
 
-  console.log(`\n🔥 Creative Fatigue Detection v1.0`);
+  console.log(`\n🔥 Creative Fatigue Detection v2.0`);
   console.log(`━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━`);
   console.log(`Account: ${accountName} (${adAccountId})`);
   console.log(`Period: Last 14 days\n`);
@@ -80,6 +81,18 @@ async function main() {
   // Also write a "latest" version
   const latestPath = join(OUTPUT_DIR, 'fatigue-report-latest.html');
   writeFileSync(latestPath, htmlReport);
+
+  // PDF Report
+  if (!skipPdf) {
+    try {
+      const { generatePdf } = await import('./pdf-generate.js');
+      const pdfPath = join(OUTPUT_DIR, `fatigue-report-${timestamp}.pdf`);
+      await generatePdf(htmlReport, pdfPath);
+    } catch (err) {
+      console.log(`  ⚠️  PDF generation skipped: ${err.message}`);
+      console.log(`  (Install puppeteer: npm install puppeteer)`);
+    }
+  }
 
   // Alerts
   console.log('🚨 Generating alerts...');
