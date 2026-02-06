@@ -1,0 +1,13 @@
+{
+  "name": "creative-fatigue",
+  "version": "1.0.0",
+  "description": "Creative Fatigue Detection — Know when your ads are dying before they cost you money.",
+  "type": "module",
+  "scripts": {
+    "analyze": "node src/index.js",
+    "test": "node src/index.js"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}

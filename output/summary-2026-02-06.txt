@@ -1,0 +1,60 @@
+📊 **Creative Fatigue Report — SWIFF**
+
+🟢 Healthy: 37
+🟡 Early Fatigue: 8
+🔴 Fatiguing: 2
+⚫ Dead: 0
+⚪ Insufficient Data: 23
+
+**All Ads (by fatigue score):**
+🔴 **75** — Ad 2 - Problem connection - Dog Walker - 22.01.2026 (CTR: 0.00%, Freq: 1.07, CPA: $1.57)
+🔴 **63** — No BS Ad 2 - BS call-out on “Natural products” - Pet Sitters - 22.01.2026 (CTR: 1.30%, Freq: 1.04, CPA: $0.67)
+🟡 **55** — No BS Ad 2 - BS call-out on “Natural products” - Surfers - 21.01.2026 (CTR: 4.13%, Freq: 1.16, CPA: $1.22)
+🟡 **53** — Ad 1 - Problem Connection - Pet Sitter - 22.01.2026 (CTR: 0.97%, Freq: 1.14, CPA: $1.22)
+🟡 **51** — Ad 1 - Social Proof - 22.01.2026 (CTR: 4.25%, Freq: 1.15, CPA: $0.95)
+🟡 **50** — Ad 2 -   Problem connection 21.01.2026 (CTR: 1.16%, Freq: 1.21, CPA: $0.37)
+🟡 **50** — No BS Ad 3 - BS call-out on “Natural products” - Surfers - 21.01.2026 (CTR: 1.04%, Freq: 1.05, CPA: $0.90)
+🟡 **50** — 30.01.2026 - Ad 2 - BS call-out on “Natural products” - warning labels (CTR: 4.88%, Freq: 1.11, CPA: $0.58)
+🟡 **42** — Ad 1 - Problem connection (CTR: 8.15%, Freq: 1.04, CPA: $1.19)
+🟡 **38** — 30.01.2026 - Ad 3 - Brand Trust - Testimonials (CTR: 4.55%, Freq: 1.29, CPA: $0.90)
+🟢 **25** — Ad 1 - Problem connection - 22.01.2026 (CTR: 3.54%, Freq: 1.11, CPA: $0.58)
+🟢 **20** — No BS Ad 3 - BS call-out on “Natural products” - Hunters/Anglers - 22.01.2026 (CTR: 7.84%, Freq: 1.09, CPA: $3.55)
+🟢 **18** — 30.01.2026 - Ad 3 - Capture Demand (CTR: 4.17%, Freq: 1.04, CPA: $0.70)
+🟢 **17** — No BS Ad 3 - BS call-out on “Natural products” - Van Lifers - 22.01.2026 (CTR: 1.77%, Freq: 1.27, CPA: $2.62)
+🟢 **16** — Ad 2 - Problem connection - Dog Walker - 22.01.2026 - Copy (CTR: 2.25%, Freq: 1.10, CPA: $1.07)
+🟢 **8** — 30.01.2026 - Ad 1 - Social Proof (CTR: 0.00%, Freq: 1.75, CPA: $0.00)
+🟢 **7** — Ad 1 - Problem connection 21.01.2026 (CTR: 1.35%, Freq: 1.14, CPA: $3.56)
+🟢 **5** — 30.01.2026 - Ad 1 - BS call-out on “Natural products” - warning labels (CTR: 5.61%, Freq: 1.23, CPA: $0.89)
+🟢 **3** — Ad 2 - Brand Trust - Shark Tank - 22.01.2026 (CTR: 0.00%, Freq: 1.20, CPA: $0.00)
+🟢 **3** — 30.01.2026 - Ad 4 - BS call-out on “Natural products” (CTR: 3.41%, Freq: 1.22, CPA: $1.06)
+🟢 **1** — Ad 1 - Problem connection 20.1.26 (CTR: 5.66%, Freq: 1.04, CPA: $0.53)
+🟢 **1** — No BS Ad 3 - BS call-out on “Natural products” - Shoe Collectors - 21.01.2026 (CTR: 6.00%, Freq: 1.25, CPA: $1.92)
+🟢 **1** — 30.01.2026 - Ad 4 - BS call-out on “Natural products” (CTR: 0.00%, Freq: 1.08, CPA: $2.00)
+🟢 **1** — 30.01.2026 - Ad 2 - Benefit (CTR: 2.50%, Freq: 1.05, CPA: $0.94)
+🟢 **0** — Ad 2 -   Problem connection (CTR: 0.00%, Freq: 1.00, CPA: $0.00)
+🟢 **0** — No BS Ad 1 - Product labels hide the truth  - Shoe Collectors - 21.01.2026 (CTR: 0.00%, Freq: 1.00, CPA: $0.00)
+🟢 **0** — No BS Ad 2 - BS call-out on “Natural products” - Van Lifers - 22.01.2026 (CTR: 0.00%, Freq: 1.00, CPA: $0.00)
+🟢 **0** — Ad 2 - Problem connection - 22.01.2026 (CTR: 6.77%, Freq: 1.12, CPA: $1.64)
+🟢 **0** — No BS Ad 3 - BS call-out on “Natural products” - Pet Sitters - 22.01.2026 (CTR: 3.45%, Freq: 1.12, CPA: $2.89)
+🟢 **0** — No BS Ad 1 - Product labels hide the truth  - Pet Sitters - 22.01.2026 (CTR: 0.00%, Freq: 1.00, CPA: $0.36)
+🟢 **0** — No BS Ad 1 - Product labels hide the truth  - Hunters/Anglers - 22.01.2026 (CTR: 0.00%, Freq: 1.00, CPA: $0.00)
+🟢 **0** — No BS Ad 2 - BS call-out on “Natural products” - Hunters/Anglers - 22.01.2026 (CTR: 0.00%, Freq: 1.00, CPA: $0.00)
+🟢 **0** — Ad 1 - Problem connection (Hunters) - 22.01.2026 (CTR: 0.00%, Freq: 1.04, CPA: $4.12)
+🟢 **0** — Ad 2 - Problem connection - 20.1.26 (CTR: 50.00%, Freq: 1.00, CPA: $0.00)
+🟢 **0** — No BS Ad 1 - Product labels hide the truth  - Surfers - 21.01.2026 (CTR: 0.00%, Freq: 1.00, CPA: $0.00)
+🟢 **0** — 30.01.2026 - Ad 1 - Capture Demand (Brand video - Full) (CTR: 9.22%, Freq: 1.10, CPA: $0.66)
+🟢 **0** — 30.01.2026 - Ad 4 - Capture Demand (CTR: 0.00%, Freq: 1.00, CPA: $0.19)
+🟢 **0** — 30.01.2026 - Ad 5 - Capture Demand (CTR: 0.00%, Freq: 1.00, CPA: $0.79)
+🟢 **0** — 30.01.2026 - Ad 1 - BS call-out on “Natural products” - warning labels (CTR: 0.00%, Freq: 1.00, CPA: $0.24)
+🟢 **0** — 30.01.2026 - Ad 3 - BS call-out on “Natural products” - artificial fragrance (CTR: 0.00%, Freq: 1.00, CPA: $0.00)
+🟢 **0** — 30.01.2026 - Ad 2 - Capture Demand (CTR: 0.00%, Freq: 1.00, CPA: $0.27)
+🟢 **0** — 30.01.2026 - Ad 2 - Brand Trust - Shark Tank (CTR: 15.70%, Freq: 1.03, CPA: $0.19)
+🟢 **0** — 30.01.2026 - Ad 1 - Benefit (CTR: 5.81%, Freq: 1.11, CPA: $0.59)
+🟢 **0** — 30.01.2026 - Ad 4 - Capture Demand - Benefit - Use Case (CTR: 0.00%, Freq: 1.00, CPA: $0.00)
+🟢 **0** — 30.01.2026 - Ad 3 - BS call-out on “Natural products” - artificial fragrance (CTR: 0.73%, Freq: 1.06, CPA: $0.49)
+🟢 **0** — 03.02.2026 - Juno Ad 3 - Brand Trust - Testimonials (CTR: 0.00%, Freq: 1.00, CPA: $0.00)
+🟢 **0** — 03.02.2026 - Juno Ad 1 - Benefit (CTR: 5.29%, Freq: 1.10, CPA: $1.54)
+
+⚡ **Action Required:**
+• Ad 2 - Problem connection - Dog Walker - 22.01.2026 → Review within 48h ($2.36/day at risk)
+• No BS Ad 2 - BS call-out on “Natural products” - Pet Sitters - 22.01.2026 → Review within 48h ($2.24/day at risk)

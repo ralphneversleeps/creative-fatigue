@@ -1,0 +1,4 @@
+node_modules/
+output/fatigue-data-*.json
+.env
+.DS_Store
